@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Image Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>✨ My Image Gallery ✨</h1>
+
+<div class="gallery">
+
+<div class="filter">
+<button onclick="showCategory('all')">All</button>
+<button onclick="showCategory('drinks')">Drinks</button>
+<button onclick="showCategory('paneer')">Paneer</button>
+<button onclick="showCategory('food')">Food</button>
+</div>
+<p id="imageNumber">1 / 7</p>
+
+<img id="mainImage" src="img1.jpg" onclick="openLightbox()">
+
+<p id="imageTitle">Image 1</p>
+
+<div class="buttons">
+<button onclick="prevImage()">⬅ Prev</button>
+<button onclick="nextImage()">Next ➡</button>
+</div>
+<div id="lightbox" onclick="closeLightbox()">
+<img id="lightboxImg">    
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
